@@ -1,4 +1,3 @@
-## Types of Messages
 | Command Byte | Message Type |
 |--------------|--------------|
 | 0x50 | [Standard Message Received](Standard-Message) |
