@@ -8,3 +8,8 @@
 | 5    | Flags       | Message Flags                  |
 | 6    | Command 1   | Command to execute             |
 | 7    | Command 2   | Command modifier Flags         |
+
+### Example (Turn on 3A.F6.30)
+|0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|------|------|------|------|------|------|------|------|
+| 0x02 | 0x62 | 0x3A | 0F6  | 0x30 | 0x0F | 0x11 | 0xFF |
