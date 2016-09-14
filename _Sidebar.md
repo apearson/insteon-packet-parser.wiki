@@ -1,2 +1,0 @@
-* Packet Types
- * Standard Message
