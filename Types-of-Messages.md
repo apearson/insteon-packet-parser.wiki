@@ -1,7 +1,7 @@
 ## Types of Messages
 | Command Byte | Message Type |
 |--------------|--------------|
-| 0x50 | [Standard Message Received](wiki/Standard-Message) |
+| 0x50 | [Standard Message Received](Standard-Message) |
 | 0x51 | Extended Message Received |
 | 0x52 | X10 Received |
 | 0x53 | ALL-Linking Completed |
