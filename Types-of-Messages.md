@@ -2,7 +2,7 @@
 | Command Byte | Message Type |
 |--------------|--------------|
 | 0x50 | [Standard Message Received](Standard-Message) |
-| 0x51 | Extended Message Received |
+| 0x51 | [Extended Message Received](Extended-Message) |
 | 0x52 | X10 Received |
 | 0x53 | ALL-Linking Completed |
 | 0x54 | Button Event Report |
